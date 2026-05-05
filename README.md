@@ -2,11 +2,13 @@
 
 Projeto desenvolvido para a disciplina de **Arquitetura e Projeto de Software**.
 
-## Descrição
-
 Este projeto demonstra a implementação do padrão comportamental **Chain of Responsibility**, que tem como objetivo evitar o acoplamento entre o remetente de uma solicitação e seus receptores, encadeando os objetos receptores e passando a solicitação ao longo da cadeia até que um objeto a trate.
 
 O padrão foi aplicado para modelar um sistema de **suporte técnico por tickets**. Cada nível de suporte é responsável por atender um tipo específico de ticket, e caso não consiga, repassa para o próximo nível da cadeia.
+
+## Diagrama de Classes:
+
+<img width="2000" height="1099" alt="Image" src="https://github.com/user-attachments/assets/73bd5da9-5819-4177-b457-a7a07beb5ecf"/>
 
 ## Estrutura
 
